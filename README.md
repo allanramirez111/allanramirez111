@@ -28,18 +28,18 @@
 <!--METRICS:start-->
 ### Activity
 
-**46,870** contributions in the last year &nbsp;·&nbsp; **194** active days &nbsp;·&nbsp; **36,348** commits authored across **35** repositories
+**47,473** contributions in the last year &nbsp;·&nbsp; **195** active days &nbsp;·&nbsp; **36,870** commits authored across **35** repositories
 
 ```text
-Python         ████████████████████▍         72.8%
-TypeScript     ████▉                         17.6%
-R              █▌                             5.1%
-Go             ▌                              1.7%
+Python         ████████████████████▍         73.0%
+TypeScript     ████▉                         17.4%
+R              █▍                             5.1%
+Go             ▌                              1.6%
 HCL            ▍                              1.4%
 JavaScript     ▎                              0.8%
 ```
 
-<sub>Language split by source bytes; notebooks and generated HTML excluded. Most of the work lives in private product repositories; these numbers come from the GitHub API, not from a hand-written list. Updated 2026-12-15.</sub>
+<sub>Language split by source bytes; notebooks and generated HTML excluded. Most of the work lives in private product repositories; these numbers come from the GitHub API, not from a hand-written list. Updated 2026-12-16.</sub>
 <!--METRICS:end-->
 
 ---
